@@ -1,0 +1,43 @@
+/* parent grid*/
+.parent-grid {
+    display: grid;
+    grid-template-columns: 25% 25% 25% 25%;
+    grid-gap: 1em;
+    width: 50%;
+    grid-template-areas: 
+    "one one two three"
+    "one one four five"
+    "six six six six"
+    "seven seven eight eight" ;
+}
+/* child item*/ 
+.item {
+    background-color: aqua;
+    color: black;
+    padding: 20px;
+}
+
+.g-1 {
+    grid-area: one;
+}
+.g-2 {
+    grid-area: two;
+}
+.g-3 {
+    grid-area: three;
+}
+.g-4 {
+    grid-area: four;
+}
+.g-5 {
+    grid-area: five;
+}
+.g-6 {
+    grid-area: six;
+}
+.g-7 {
+    grid-area: seven;
+}
+.g-8 {
+    grid-area: eight;
+}
